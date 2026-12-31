@@ -47,9 +47,7 @@ DATE_RE = re.compile(rf"\b({MONTH_YEAR})(?:[\s,;(]*rev(?:ised|\.)?\s+{MONTH_YEAR
 BREAKS_RE = re.compile(r"(?:\s*<br>){3,}")
 LEADING_BREAKS_RE = re.compile(r"^(?:\s|<br>|<p>|</p>)+")
 
-KEPT_TAGS = set(
-    "a b blockquote br center div i img li ol p pre s small sup table td tr tt u ul".split()
-)
+KEPT_TAGS = {"a", "b", "blockquote", "br", "center", "div", "i", "img", "li", "ol", "p", "pre", "s", "small", "sup", "table", "td", "tr", "tt", "u", "ul"}
 VOID_TAGS = {"br", "img"}
 MIN_IMAGE_SIZE = 20  # Smaller images are bullets and spacers.
 
